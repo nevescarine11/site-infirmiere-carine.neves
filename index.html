@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf4f5">
+  <meta name="description" content="NEVES Carine, infirmière libérale à domicile à Sens (89100). Contactez le cabinet au 03 86 65 73 08.">
+  <title>NEVES Carine – Infirmière libérale à domicile à Sens</title>
+  <style>
+    :root {
+      --ink: #203b48;
+      --muted: #58717a;
+      --teal: #287c83;
+      --teal-dark: #1d6269;
+      --pale: #eaf4f5;
+      --cream: #fbfaf6;
+      --white: #fff;
+      --line: #dce8e8;
+      --shadow: 0 18px 50px rgba(32, 59, 72, .09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--cream);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 22px 0; background: rgba(255,255,255,.88); border-bottom: 1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:flex; align-items:center; gap:12px; text-decoration:none; font-weight:750; letter-spacing:.01em; }
+    .brand-mark {
+      display:grid; place-items:center; width:46px; height:46px; border-radius:15px;
+      color:white; background:var(--teal); padding:5px;
+    }
+    .brand-mark svg { width:100%; height:100%; }
+    .brand small { display:block; color:var(--muted); font-weight:500; font-size:12px; letter-spacing:.04em; }
+    .nav a.call { text-decoration:none; background:var(--teal); color:white; padding:11px 18px; border-radius:999px; font-weight:700; }
+    .hero {
+      background: radial-gradient(circle at 85% 15%, #d6ebea 0, transparent 34%), linear-gradient(135deg, #edf6f5, #f8faf7);
+      padding:82px 0 76px;
+    }
+    .hero-grid { display:grid; grid-template-columns:1.2fr .8fr; align-items:center; gap:54px; }
+    .eyebrow { color:var(--teal-dark); text-transform:uppercase; font-size:12px; letter-spacing:.16em; font-weight:800; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size:clamp(42px, 6vw, 66px); line-height:1.08; letter-spacing:-.035em; margin:15px 0 20px; font-weight:500; }
+    .hero p { max-width:590px; color:var(--muted); font-size:18px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:14px 21px; border-radius:999px; font-weight:750; text-decoration:none; transition:transform .15s ease, background .15s ease; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-primary { background:var(--teal); color:white; box-shadow:0 8px 20px rgba(40,124,131,.2); }
+    .btn-primary:hover { background:var(--teal-dark); }
+    .btn-secondary { background:white; color:var(--ink); border:1px solid var(--line); }
+    .visual { min-height:300px; display:grid; place-items:center; }
+    .circle {
+      width:min(320px, 75vw); aspect-ratio:1; border-radius:50%;
+      background:linear-gradient(145deg,#d9ece9,#f7fbf8); display:grid; place-items:center;
+      border:1px solid #d5e7e5; box-shadow:var(--shadow); position:relative;
+    }
+    .circle:before,.circle:after { content:""; position:absolute; border:1px solid rgba(40,124,131,.16); border-radius:50%; inset:22px; }
+    .circle:after { inset:43px; }
+    .cross { position:relative; z-index:1; color:var(--teal); font-size:116px; font-weight:200; line-height:1; }
+    section { padding:76px 0; }
+    .section-heading { max-width:650px; margin-bottom:34px; }
+    h2 { font-family:Georgia, "Times New Roman", serif; font-weight:500; font-size:clamp(32px,4vw,43px); line-height:1.15; margin:8px 0 13px; }
+    .section-heading p { color:var(--muted); margin:0; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { background:white; border:1px solid var(--line); border-radius:20px; padding:25px; box-shadow:0 8px 24px rgba(32,59,72,.035); }
+    .card-icon { width:43px; height:43px; display:grid; place-items:center; border-radius:14px; background:var(--pale); color:var(--teal); font-size:21px; margin-bottom:17px; }
+    .card h3 { margin:0 0 8px; font-size:18px; }
+    .card p { margin:0; color:var(--muted); font-size:15px; }
+    .band { background:#edf5f3; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:38px; align-items:start; }
+    .contact-panel { background:white; padding:30px; border-radius:22px; border:1px solid var(--line); box-shadow:var(--shadow); }
+    .contact-row { display:flex; gap:14px; align-items:flex-start; padding:15px 0; border-bottom:1px solid var(--line); }
+    .contact-row:last-of-type { border-bottom:0; }
+    .contact-row .card-icon { flex:0 0 42px; margin:0; }
+    .contact-row strong { display:block; margin-bottom:2px; }
+    .contact-row span,.contact-row a { color:var(--muted); }
+    .contact-row a:hover { color:var(--teal-dark); }
+    .notice { margin-top:20px; padding:16px 18px; border-left:3px solid var(--teal); background:#f5f9f8; color:var(--muted); font-size:14px; border-radius:0 12px 12px 0; }
+    footer { padding:26px 0; background:#203b48; color:#e7f0f0; font-size:13px; }
+    footer .foot { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    footer a { color:#e7f0f0; }
+    @media (max-width:760px) {
+      .hero { padding:58px 0 50px; }
+      .hero-grid,.contact-grid { grid-template-columns:1fr; gap:25px; }
+      .visual { min-height:230px; }
+      .circle { width:230px; }
+      .cross { font-size:88px; }
+      .cards { grid-template-columns:1fr; }
+      section { padding:58px 0; }
+      .nav { align-items:flex-start; }
+      .nav a.call { padding:9px 13px; font-size:14px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .btn { transition:none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="Accueil NEVES Carine">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img" aria-label="Logo médical">
+            <path d="M24 43S5 31 5 17C5 9 15 5 24 14C33 5 43 9 43 17C43 31 24 43 24 43Z" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/>
+            <path d="M21 13h6v7h7v6h-7v7h-6v-7h-7v-6h7z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>NEVES Carine<small>INFIRMIÈRE LIBÉRALE</small></span>
+      </a>
+      <a class="call" href="tel:+33386657308">☎ 03 86 65 73 08</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Soins infirmiers à domicile · Sens (89100)</div>
+          <h1>Prendre soin de vous, chez vous.</h1>
+          <p>NEVES Carine, infirmière libérale à Sens. Pour toute demande de renseignement ou de prise de contact, je vous invite à me joindre par téléphone.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="tel:+33386657308">☎ Appeler le 03 86 65 73 08</a>
+            <a class="btn btn-secondary" href="#contact">Coordonnées et accès</a>
+          </div>
+        </div>
+        <div class="visual" aria-hidden="true">
+          <div class="circle"><span class="cross">+</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow">Votre infirmière</div>
+          <h2>Les soins infirmiers à domicile</h2>
+          <p>Vous recherchez une infirmière libérale à Sens ? Contactez NEVES Carine afin d’échanger sur votre demande et les possibilités de prise en charge à domicile. Les interventions sont proposées sur Sens uniquement.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="card-icon" aria-hidden="true">●</div><h3>Prises de sang et prélèvements</h3><p>Prélèvements infirmiers à domicile, selon prescription et modalités de prise en charge.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">✚</div><h3>Pansements et soins de plaies</h3><p>Soins de plaies et renouvellement de pansements selon les besoins et la prescription.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">✚</div><h3>Injections et vaccinations</h3><p>Actes infirmiers réalisés dans le cadre réglementaire et selon les prescriptions nécessaires.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">▤</div><h3>Perfusions</h3><p>Prise en charge des perfusions à domicile selon prescription et conditions requises.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">♡</div><h3>Soins d’hygiène et de confort</h3><p>Accompagnement dans les soins quotidiens et le maintien du confort à domicile.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">▣</div><h3>Suivi des traitements et conseils</h3><p>Surveillance infirmière et accompagnement dans le suivi des traitements.</p></article>
+          <article class="card"><div class="card-icon" aria-hidden="true">▦</div><h3>Rendez-vous au cabinet</h3><p>Des rendez-vous au cabinet sont possibles, sur appel téléphonique préalable.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="eyebrow">Contact</div>
+          <h2>Besoin d’un renseignement ?</h2>
+          <p style="color:var(--muted)">Pour toute demande concernant les soins infirmiers à domicile à Sens ou pour un rendez-vous au cabinet, contactez directement NEVES Carine par téléphone.</p>
+          <a class="btn btn-primary" href="tel:+33386657308">☎ Appeler maintenant</a>
+          <div class="notice">En cas d’urgence médicale, appelez le 15 (SAMU) ou le 112. Ce site ne permet pas de transmettre une demande de soins urgente.</div>
+        </div>
+        <div class="contact-panel">
+          <div class="contact-row">
+            <div class="card-icon" aria-hidden="true">♙</div>
+            <div><strong>NEVES Carine</strong><span>Infirmière libérale à domicile</span></div>
+          </div>
+          <div class="contact-row">
+            <div class="card-icon" aria-hidden="true">☎</div>
+            <div><strong>Téléphone</strong><a href="tel:+33386657308">03 86 65 73 08</a></div>
+          </div>
+          <div class="contact-row">
+            <div class="card-icon" aria-hidden="true">⌖</div>
+            <div><strong>Adresse</strong><span>25 rue des Trois Croissants<br>89100 Sens, France</span></div>
+          </div>
+          <a class="btn btn-secondary" style="width:100%;margin-top:18px" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=25+rue+des+Trois+Croissants+89100+Sens+France">Voir l’itinéraire sur Google Maps ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© <span id="year">2026</span> NEVES Carine – Infirmière libérale à Sens</span>
+      <span>Interventions à Sens uniquement · Site informatif</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
